@@ -22,9 +22,9 @@ log = logging.getLogger("RadheGuardian")
 # ============================
 # Initialize Bot
 # ============================
-API_ID = int(os.getenv("API_ID"))
-API_HASH = os.getenv("API_HASH")
-BOT_TOKEN = os.getenv("BOT_TOKEN")
+API_ID = int(os.getenv("API_ID","35018402"))
+API_HASH = os.getenv("API_HASH","ce6063abcb7deaf774c4fe5b98800877")
+BOT_TOKEN = os.getenv("BOT_TOKEN","8542458244:AAEXG1syzqECBWMWWcn5w0q7fKE3f9alC48")
 
 app = Client(
     "radhe_guardian",
